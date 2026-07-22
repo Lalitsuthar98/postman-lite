@@ -1,0 +1,22 @@
+html,
+body,
+#root{
+
+    margin:0;
+    padding:0;
+    min-height:100%;
+
+}
+.dark{
+
+    min-height:100vh;
+    color:#e8eaed;
+
+}
+
+.light{
+
+    min-height:100vh;
+    color:#111827;
+
+}

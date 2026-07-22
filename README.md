@@ -270,25 +270,6 @@ https://api.github.com/users/octocat
 
 ---
 
-# 📸 Screenshots
-
-Add screenshots here.
-
-Example
-
-```
-screenshots/
-
-Home.png
-
-DarkMode.png
-
-History.png
-
-Response.png
-```
-
----
 
 # 🔮 Future Enhancements
 
